@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pocket Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pocket Tracker</h1>
+            <p>Keep track of your money in one simple place.</p>
+        </header>
+
+        <section class="summary">
+            <div class="summary-card balance-card">
+                <h2>Current Balance</h2>
+                <p id="balance">£0.00</p>
+            </div>
+            <div class="summary-card">
+                <h2>Total Income</h2>
+                <p id="income">£0.00</p>
+            </div>
+            <div class="summary-card">
+                <h2>Total Expenses</h2>
+                <p id="expenses">£0.00</p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Add a transaction</h2>
+            <div class="form-grid">
+                <div>
+                    <label for="name">Description</label>
+                    <input type="text" id="name" placeholder="e.g. Food shopping">
+                </div>
+                <div>
+                    <label for="amount">Amount (£)</label>
+                    <input type="number" id="amount" min="0.01" step="0.01" placeholder="e.g. 15">
+                </div>
+                <div>
+                    <label for="type">Transaction type</label>
+                    <select id="type">
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option value="Food">Food</option>
+                        <option value="Travel">Travel</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Salary">Salary</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+            </div>
+            <button id="add-button">Add transaction</button>
+            <p id="message" class="message"></p>
+        </section>
+
+        <section class="panel">
+            <h2>Transaction history</h2>
+            <p id="empty-message">Your transactions will appear here.</p>
+            <div id="transaction-list" class="transaction-list"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

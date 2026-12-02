@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 16px;
+    font-family: Arial, sans-serif;
+    background: #f3eff8;
+    color: #29213a;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+    color: #5b2a86;
+}
+
+header p {
+    color: #6d6477;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.summary-card,
+.panel {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(45, 25, 65, 0.07);
+}
+
+.summary-card h2 {
+    margin: 0 0 12px;
+    font-size: 15px;
+    color: #6d6477;
+}
+
+.summary-card p {
+    margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.balance-card {
+    border-top: 4px solid #7b3fb0;
+}
+
+.panel {
+    margin-bottom: 22px;
+}
+
+.panel h2 {
+    margin-top: 0;
+    color: #4d286d;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d8cde2;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #b68bd5;
+    border-color: #7b3fb0;
+}
+
+button {
+    margin-top: 18px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #6b3295;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4e216f;
+}
+
+.message {
+    min-height: 18px;
+    margin-bottom: 0;
+    color: #a12d43;
+    font-size: 14px;
+}
+
+.transaction {
+    padding: 13px 0;
+    border-bottom: 1px solid #eee7f3;
+    line-height: 1.5;
+}
+
+.transaction:last-child {
+    border-bottom: none;
+}
+
+.transaction strong {
+    color: #39234d;
+}
+
+.income-text {
+    color: #21834c;
+}
+
+.expense-text {
+    color: #b13b4b;
+}
+
+@media (max-width: 650px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
